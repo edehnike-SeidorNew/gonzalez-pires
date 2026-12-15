@@ -234,6 +234,7 @@ body{padding-top:72px;}
 .grid-3{grid-template-columns:repeat(3,1fr);}
 .grid-4{grid-template-columns:repeat(4,1fr);}
 .grid-5{grid-template-columns:repeat(5,1fr);}
+.grid-6{grid-template-columns:repeat(3,1fr);}
 
 .card{
   background:#fff;
@@ -887,6 +888,7 @@ body{padding-top:72px;}
   .grid-4{grid-template-columns:repeat(2,1fr);}
   .grid-3{grid-template-columns:repeat(2,1fr);}
   .grid-5{grid-template-columns:repeat(2,1fr);}
+  .grid-6{grid-template-columns:repeat(2,1fr);}
   .two-col,.contact-location-grid{grid-template-columns:1fr;gap:40px;}
   .location-split{grid-template-columns:1fr;gap:24px;}
   .location-info-card{min-height:auto;}
@@ -943,7 +945,7 @@ body{padding-top:72px;}
 
 @media (max-width: 760px){
   html{font-size:15px;}
-  .grid-4,.grid-3,.grid-2,.grid-5{grid-template-columns:1fr;}
+  .grid-4,.grid-3,.grid-2,.grid-5,.grid-6{grid-template-columns:1fr;}
   .form-row{grid-template-columns:1fr;}
   .hero{padding:80px 0 60px;}
   .areas-line-grid,.areas-extra-grid{grid-template-columns:1fr;}
